@@ -7,7 +7,7 @@
 sh -c "$(curl -fsLS get.chezmoi.io/lb)"
 
 # install chezmoi and dotfiles
-sh -c "$(curl -fsLS get.chezmoi.io/lb)" -- init --apply sodabyte
+sh -c "$(curl -fsLS get.chezmoi.io/lb)" -- init --apply decipherd
 ```
 
 ## Screenshots
